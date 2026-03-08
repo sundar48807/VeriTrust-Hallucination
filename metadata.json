@@ -1,0 +1,5 @@
+{
+  "name": "VeriTrust AI Hallucination Detector",
+  "description": "A professional-grade tool for detecting and analyzing hallucinations in AI-generated content using advanced claim decomposition and real-time fact-checking.",
+  "requestFramePermissions": []
+}
